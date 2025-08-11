@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+
+
+.title{ color: brown;
+background-color: white;}
+body {
+    background-color: white;
+    font-family: 'manrope', sans-serif;
+    font-size: 16px;
+    color: black;
+}
+
+.button.masterclass {
+    background-color: rgb(67, 144, 188);
+    color: black;
+    border: 10px solid rgb(67, 144, 188);
+    padding: 6px 4px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 15px;
+}
+
+.button.mylinkedin {
+    background-color: #009933;
+    color: black;
+    border: 10px solid #009933;
+    padding: 6px 4px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 15px;
+    position: relative;
+    left: 85%;
+}
+
+.box {
+    background-color: white;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 40px;
+    border-radius: 10px;
+    border-box-sizing: border-box;
+}
